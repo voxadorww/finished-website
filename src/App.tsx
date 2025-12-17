@@ -221,7 +221,6 @@ export default function App() {
       setShowAdminPanel(false);
       setEditingProject(null);
     } catch (error) {
-      console.error("Error saving project:", error);
       toast.error(error instanceof Error ? error.message : "Failed to save project");
     }
   };
@@ -292,7 +291,6 @@ export default function App() {
       setShowContentEditor(false);
       toast.success("Website content updated successfully!");
     } catch (error) {
-      console.error("Error saving content:", error);
       toast.error(error instanceof Error ? error.message : "Failed to save content");
     }
   };
